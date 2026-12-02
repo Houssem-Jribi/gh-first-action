@@ -12,3 +12,9 @@ jobs:
 
       - name: Print goodbye
         run: echo "goodbye"
+      - name: print date
+        run: date
+      - run: |
+         echo "one"
+         echo "two"
+         
